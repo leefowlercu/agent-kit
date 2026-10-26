@@ -1,0 +1,19 @@
+{
+  "name": "terraform-standards",
+  "version": "0.1.0",
+  "description": "Terraform module layout and code generation standards for writing, reviewing, and refactoring Terraform",
+  "author": {
+    "name": "Lee Fowler"
+  },
+  "homepage": "https://github.com/leefowlercu/agent-kit/tree/master/plugins/terraform-standards",
+  "repository": "https://github.com/leefowlercu/agent-kit",
+  "license": "MIT",
+  "keywords": [
+    "terraform",
+    "hcl",
+    "standards",
+    "modules",
+    "tfe",
+    "code-review"
+  ]
+}

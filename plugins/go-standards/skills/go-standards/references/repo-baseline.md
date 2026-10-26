@@ -1,6 +1,6 @@
 # Go Repository Baseline
 
-Use this reference when creating a new Go module, changing package layout, adding logging, or deciding how to structure tests. Treat nearer repo instructions as higher priority.
+Use this reference when creating a new Go module, changing package layout, adding logging, or deciding how to structure tests. Precedence in `SKILL.md` applies.
 
 ## Module Layout
 

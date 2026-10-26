@@ -1,0 +1,36 @@
+{
+  "name": "terraform-standards",
+  "version": "0.1.0",
+  "description": "Terraform module layout and code generation standards for writing, reviewing, and refactoring Terraform",
+  "author": {
+    "name": "Lee Fowler"
+  },
+  "homepage": "https://github.com/leefowlercu/agent-kit/tree/master/plugins/terraform-standards",
+  "repository": "https://github.com/leefowlercu/agent-kit",
+  "license": "MIT",
+  "keywords": [
+    "terraform",
+    "hcl",
+    "standards",
+    "modules",
+    "tfe",
+    "code-review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Terraform Standards",
+    "shortDescription": "Personal Terraform module and layout defaults",
+    "longDescription": "Use Terraform Standards to write, review, and refactor Terraform with consistent root and child module layout, separate files for data sources, locals, import blocks, and moved blocks, environment tfvars files, and clear variable and output conventions. The project's own written standards, tooling, and existing conventions take precedence over these defaults.",
+    "developerName": "Lee Fowler",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/leefowlercu/agent-kit/tree/master/plugins/terraform-standards",
+    "defaultPrompt": [
+      "Use $terraform-standards to write or review this Terraform change, following the project's own conventions first."
+    ]
+  }
+}

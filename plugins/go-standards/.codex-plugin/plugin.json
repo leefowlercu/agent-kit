@@ -1,6 +1,6 @@
 {
   "name": "go-standards",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "description": "Stdlib-grounded Go engineering standards for implementation, review, refactoring, and testing",
   "author": {
     "name": "Lee Fowler"
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Go Standards",
     "shortDescription": "Stdlib-grounded Go engineering standards",
-    "longDescription": "Use Go Standards to implement, review, refactor, diagnose, and test Go code with standard-library-grade API, documentation, error-handling, compatibility, concurrency, and testing discipline. Targeted references provide self-contained examples and cover repository layout, Cobra commands, and typed Viper configuration.",
+    "longDescription": "Use Go Standards to implement, review, refactor, diagnose, and test Go code with standard-library-grade API, documentation, error-handling, compatibility, concurrency, and testing discipline. Targeted references provide self-contained examples and cover repository layout, Cobra commands, and typed Viper configuration. The project's own written standards, tooling, and existing conventions take precedence over these defaults.",
     "developerName": "Lee Fowler",
     "category": "Productivity",
     "capabilities": [

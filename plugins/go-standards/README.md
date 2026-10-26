@@ -2,12 +2,12 @@
 
 Stdlib-grounded Go engineering standards for implementation, review, refactoring, and testing.
 
-**Version**: 0.1.3
+**Version**: 0.2.0
 **License**: MIT
 
 ## Overview
 
-This plugin packages the `go-standards` skill for both Claude Code and Codex. It guides Go work toward small and compatible APIs, explicit contracts, deterministic tests, contextual errors, documented concurrency behavior, and ordinary standard-library patterns, with self-contained examples and comprehensive references for repository layout, Cobra, and Viper.
+This plugin packages the `go-standards` skill for both Claude Code and Codex. It guides Go work toward small and compatible APIs, explicit contracts, deterministic tests, contextual errors, documented concurrency behavior, and ordinary standard-library patterns, with self-contained examples and comprehensive references for repository layout, Cobra, and Viper. The skill holds personal defaults: a project's own written standards, tooling, and existing conventions take precedence.
 
 ## Installation
 
@@ -27,7 +27,7 @@ Then restart Codex and install `go-standards` from the `Lee Fowler Agent Kit` ma
 
 ## Usage
 
-Invoke the skill explicitly, or let Claude Code or Codex select it automatically when working on Go code:
+Claude Code and Codex select the skill automatically when working on Go code. It can also be invoked explicitly:
 
 ```text
 /go-standards:go-standards
@@ -52,4 +52,4 @@ A Go toolchain is required to format and test Go changes. Cobra, Viper, and godo
 
 ## Documentation
 
-See [skills/go-standards/SKILL.md](skills/go-standards/SKILL.md) for the core workflow. Detailed guidance is loaded selectively from [skills/go-standards/references](skills/go-standards/references).
+See [skills/go-standards/SKILL.md](skills/go-standards/SKILL.md) for the precedence rules and core workflow. Detailed guidance is loaded selectively from [skills/go-standards/references](skills/go-standards/references).

@@ -4,4 +4,4 @@ interface:
   default_prompt: "Use $go-standards to implement or review this Go change with standard-library-grade API, test, and error-handling discipline."
 
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

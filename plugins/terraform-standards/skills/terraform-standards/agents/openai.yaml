@@ -1,0 +1,7 @@
+interface:
+  display_name: "Terraform Standards"
+  short_description: "Personal Terraform module and layout defaults"
+  default_prompt: "Use $terraform-standards to write or review this Terraform change, following the project's own conventions first."
+
+policy:
+  allow_implicit_invocation: true

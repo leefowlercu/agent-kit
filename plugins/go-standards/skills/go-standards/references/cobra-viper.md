@@ -1,6 +1,6 @@
 # Cobra And Viper Standards
 
-Use this reference when a Go repo uses Cobra, Viper, or both. Treat nearer repo instructions as higher priority.
+Use this reference when a Go repo uses Cobra, Viper, or both. Precedence in `SKILL.md` applies.
 
 ## Cobra Layout
 

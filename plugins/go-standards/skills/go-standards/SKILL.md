@@ -1,7 +1,6 @@
 ---
 name: go-standards
-description: Stdlib-grounded Go engineering standards for implementing, reviewing, refactoring, or testing Go code. Use when Codex works on Go packages, CLIs, libraries, concurrency primitives, parsers, formatters, config loading, errors, documentation, examples, table-driven tests, fuzz tests, compatibility-sensitive APIs, or repository standards for high-quality Go code.
-disable-model-invocation: true
+description: Personal Go engineering defaults, grounded in the standard library, for implementing, reviewing, refactoring, or testing Go code. Use when working on Go packages, CLIs, libraries, concurrency primitives, parsers, formatters, config loading, errors, documentation, examples, table-driven tests, fuzz tests, compatibility-sensitive APIs, or repository standards for high-quality Go code. The project's own conventions take precedence over these defaults.
 ---
 
 # Go Standards
@@ -10,15 +9,30 @@ disable-model-invocation: true
 
 Use this skill to make Go code boring, explicit, well-tested, and compatible. Prefer the Go standard library's ordinary public-package style over clever runtime/compiler/internal tricks.
 
-Before editing, inspect the nearest repo instructions, `go.mod`, package layout, existing tests, and local naming/error conventions. Treat nearer `AGENTS.md` or user instructions as higher priority than this skill.
+## Precedence
+
+This skill holds the user's personal Go defaults. It fills gaps; it does not override the project.
+
+When guidance conflicts, follow the first source that addresses it:
+
+1. The user's instructions in the current conversation.
+2. The project's written standards: the nearest `AGENTS.md` or `CLAUDE.md`, `CONTRIBUTING.md`, and style or architecture docs.
+3. The project's enforced tooling: `.golangci.yml`, pre-commit hooks, and the checks CI runs.
+4. The conventions in the surrounding code: package layout, naming, error wording, and test libraries and structure. If the repository is inconsistent, match the nearest code (the same package or module).
+5. This skill, including its references.
+
+- Do not restructure, rename, or reformat existing code to match this skill unless the user asks.
+- Apply this skill's layout and style rules only where the project has no rule or pattern of its own.
+- In reviews, judge code against the project's conventions, not this skill's.
+- When following the project means departing from this skill in a way the user might not expect, say so in one line.
 
 ## Core Workflow
 
 1. Classify the task as implementation, bug fix, API design, refactor, review, or diagnosis.
-2. Read the target package and its tests before proposing code.
-3. Write or update tests first when behavior changes; use the standard `testing` package.
-4. Implement the smallest API and implementation that satisfies the tests and local conventions.
-5. Run `gofmt` on changed Go files, then run the narrowest meaningful `go test` command. Broaden to `go test ./...` when shared behavior or package boundaries changed.
+2. Before proposing code, check Precedence sources 2-4: instruction files, lint and CI configuration, `go.mod`, and the target package and its tests.
+3. Write or update tests first when behavior changes; use the standard `testing` package unless the project uses another test library.
+4. Implement the smallest API and implementation that satisfies the tests and the project's conventions.
+5. Run `gofmt`, or the project's configured formatter, on changed Go files, then run the narrowest meaningful `go test` command. Broaden to `go test ./...` when shared behavior or package boundaries changed.
 6. Report exact commands run and any unverified risk.
 
 ## Default Standards
@@ -44,7 +58,7 @@ Load only the reference needed for the task:
 
 ## Review Posture
 
-For Go reviews, lead with correctness, compatibility, race/deadlock risk, API ambiguity, error matching regressions, missing tests, and portability. Avoid style-only findings unless they materially affect maintainability or violate local standards.
+For Go reviews, lead with correctness, compatibility, race/deadlock risk, API ambiguity, error matching regressions, missing tests, and portability. Avoid style-only findings unless they materially affect maintainability or violate the project's conventions. Do not flag code for departing from this skill where the project follows its own convention.
 
 ## Do Not Generalize
 
