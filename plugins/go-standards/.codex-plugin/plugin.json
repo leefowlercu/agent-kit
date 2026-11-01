@@ -1,6 +1,6 @@
 {
   "name": "go-standards",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Stdlib-grounded Go engineering standards for implementation, review, refactoring, and testing",
   "author": {
     "name": "Lee Fowler"

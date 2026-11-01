@@ -11,8 +11,7 @@ Use this reference when a Go repo uses Cobra, Viper, or both. Precedence in `SKI
 - Name the subcommand package `subcommands`.
 - Keep one subcommand per file.
 - Use PascalCase for exported subcommand variables, such as `StartCmd`.
-- Include `helpers.go` in every `subcommands/` directory, even when it is initially minimal.
-- Put helpers shared by subcommands in `subcommands/helpers.go`; keep command-specific logic in the command file.
+- When subcommands share helpers, put them in `subcommands/helpers.go`; keep command-specific logic in the command file.
 
 ## Cobra Command Fields
 

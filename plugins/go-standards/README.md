@@ -2,7 +2,7 @@
 
 Stdlib-grounded Go engineering standards for implementation, review, refactoring, and testing.
 
-**Version**: 0.2.0
+**Version**: 0.2.1
 **License**: MIT
 
 ## Overview
