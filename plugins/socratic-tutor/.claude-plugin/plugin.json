@@ -1,0 +1,16 @@
+{
+  "name": "socratic-tutor",
+  "version": "0.1.0",
+  "description": "Guides learners toward mastery through Socratic questions, skill tracking, and spaced review",
+  "author": {
+    "name": "Jane Street Group, LLC"
+  },
+  "homepage": "https://github.com/janestreet/agent_skills/tree/master/socratic-tutor",
+  "repository": "https://github.com/janestreet/agent_skills",
+  "license": "MIT",
+  "keywords": [
+    "tutoring",
+    "learning",
+    "socratic-method"
+  ]
+}

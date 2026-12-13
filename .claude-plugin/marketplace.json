@@ -98,6 +98,19 @@
       "license": "MIT",
       "strict": false,
       "source": "./plugins/terraform-standards"
+    },
+    {
+      "name": "socratic-tutor",
+      "description": "Guides learners toward mastery through Socratic questions, skill tracking, and spaced review",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jane Street Group, LLC"
+      },
+      "keywords": ["tutoring", "learning", "socratic-method"],
+      "category": "productivity",
+      "license": "MIT",
+      "strict": false,
+      "source": "./plugins/socratic-tutor"
     }
   ]
 }

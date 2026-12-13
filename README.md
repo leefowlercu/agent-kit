@@ -59,6 +59,7 @@ Codex reads the repo marketplace from `.agents/plugins/marketplace.json`. Restar
 | [bro](plugins/bro) | Restates the previous assistant response in plain, concise language | 0.1.0 |
 | [go-standards](plugins/go-standards) | Stdlib-grounded Go engineering standards for implementation, review, refactoring, and testing | 0.2.1 |
 | [terraform-standards](plugins/terraform-standards) | Terraform module layout and code generation standards for writing, reviewing, and refactoring Terraform | 0.1.0 |
+| [socratic-tutor](plugins/socratic-tutor) | Guides learners toward mastery through Socratic questions, skill tracking, and spaced review | 0.1.0 |
 
 ## Repository Structure
 
@@ -174,17 +175,27 @@ agent-kit/
 │   │           ├── agents/
 │   │           │   └── openai.yaml         # Codex skill UI metadata
 │   │           └── references/             # Go, Cobra, and Viper standards
-│   └── terraform-standards/
+│   ├── terraform-standards/
+│   │   ├── .claude-plugin/
+│   │   │   └── plugin.json                 # Claude Code plugin metadata
+│   │   ├── .codex-plugin/
+│   │   │   └── plugin.json                 # Codex plugin metadata
+│   │   ├── README.md                       # Plugin documentation
+│   │   └── skills/
+│   │       └── terraform-standards/
+│   │           ├── SKILL.md                # Terraform precedence, workflow, and standards
+│   │           └── agents/
+│   │               └── openai.yaml         # Codex skill UI metadata
+│   └── socratic-tutor/
 │       ├── .claude-plugin/
 │       │   └── plugin.json                 # Claude Code plugin metadata
 │       ├── .codex-plugin/
 │       │   └── plugin.json                 # Codex plugin metadata
+│       ├── LICENSE.md                      # Upstream MIT license
 │       ├── README.md                       # Plugin documentation
 │       └── skills/
-│           └── terraform-standards/
-│               ├── SKILL.md                # Terraform precedence, workflow, and standards
-│               └── agents/
-│                   └── openai.yaml         # Codex skill UI metadata
+│           └── socratic-tutor/
+│               └── SKILL.md                # Socratic tutoring workflow
 └── LICENSE
 ```
 

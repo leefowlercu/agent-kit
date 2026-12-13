@@ -1,0 +1,30 @@
+{
+  "name": "socratic-tutor",
+  "version": "0.1.0",
+  "description": "Guides learners toward mastery through Socratic questions, skill tracking, and spaced review",
+  "author": {
+    "name": "Jane Street Group, LLC"
+  },
+  "homepage": "https://github.com/janestreet/agent_skills/tree/master/socratic-tutor",
+  "repository": "https://github.com/janestreet/agent_skills",
+  "license": "MIT",
+  "keywords": [
+    "tutoring",
+    "learning",
+    "socratic-method"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Socratic Tutor",
+    "shortDescription": "Learn through guided questions and practice",
+    "longDescription": "Guides learners toward mastery through Socratic questions, skill tracking, and spaced review",
+    "developerName": "Jane Street Group, LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Use $socratic-tutor to teach me a topic one question at a time."
+    ]
+  }
+}
